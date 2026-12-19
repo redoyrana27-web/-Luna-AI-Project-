@@ -13,3 +13,9 @@ class LunaAccessibilityService : AccessibilityService() {
     }
 }
 
+override fun onAccessibilityEvent(event: AccessibilityEvent?) {
+    val packageName = event?.packageName?.toString()
+    if (packageName != null) {
+        // এখানে অ্যাপের নামের সাথে কাজ করা যাবে
+    }
+}
